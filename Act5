@@ -1,0 +1,13 @@
+import 'dart:io';
+
+void main() {
+    print("Enter your Age");
+    int? number=int.parse(stdin.readLineSync()!);
+    print("your age is ${number}");
+
+    if (number >= 18) {
+        print("You're an adult");
+    } else {
+        print("You're an minor");
+    }
+}
